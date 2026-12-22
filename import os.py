@@ -2,7 +2,7 @@ import os
 import json
 import pandas as pd
 
-carpeta_base = r"C:\Users\cuito\OneDrive\Escritorio\burros"
+carpeta_base = r"E:\CIENCIA DE DATOS_001\burros"
 ruta_parquet = os.path.join(carpeta_base, "incendios_armonizados_2012_2025.parquet")
 carpeta_salida = os.path.join(carpeta_base, "web_data")
 os.makedirs(carpeta_salida, exist_ok=True)

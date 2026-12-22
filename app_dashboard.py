@@ -9,7 +9,7 @@ st.set_page_config(
     layout="wide",
 )
 
-CARPETA_BASE = r"C:\Users\cuito\OneDrive\Escritorio\burros"
+CARPETA_BASE = r"E:\CIENCIA DE DATOS_001\burros"
 RUTA_PARQUET = os.path.join(CARPETA_BASE, "incendios_armonizados_2012_2025.parquet")
 
 

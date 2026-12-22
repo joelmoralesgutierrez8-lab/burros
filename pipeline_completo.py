@@ -134,7 +134,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-CARPETA_BASE = r"C:\Users\cuito\OneDrive\Escritorio\burros"
+CARPETA_BASE = r"E:\CIENCIA DE DATOS_001\burros"
 RUTA_DB = os.path.join(CARPETA_BASE, "incendios_db_general_2012_2025.parquet")
 RUTA_MODELO = os.path.join(CARPETA_BASE, "modelo_incendios_lgbm.pkl")
 
