@@ -1,6 +1,6 @@
 # Calendario de quemas — MODIS + VIIRS armonizados (México, 2000–2025)
 
-Proyecto para el reto **Harmonization of MODIS and VIIRS Hot Spots** de **NASA Space Apps Challenge 2026** (Equipo **Burros Biónicos** — IPN ESCOM).
+Proyecto para el reto **Harmonization of MODIS and VIIRS Hot Spots** de **NASA Space Apps Challenge 2026** (Equipo **Burros Biónicos** — IPN UPIIAP).
 
 🌐 **Aplicación Web Interactiva (GitHub Pages):** [Abrir Calendario de Quemas](https://joelmoralesgutierrez8-lab.github.io/calendario-quemas-mexico/)  
 📄 **Documento Matemático y Estadístico Extenso (PDF):** [`Extenso_procedimiento_matematico_y_estadistico.pdf`](./Extenso_procedimiento_matematico_y_estadistico.pdf)  
