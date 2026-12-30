@@ -2,8 +2,9 @@
 
 Proyecto para el reto **Harmonization of MODIS and VIIRS Hot Spots** de **NASA Space Apps Challenge 2026** (Equipo **Burros Biónicos** — IPN ESCOM).
 
-🌐 **Aplicación Web Interactiva (GitHub Pages):** [Abrir Calendario de Quemas](https://joelmoralesgutierrez8-lab.github.io/burros/)  
-📄 **Documento Matemático y Estadístico Extenso (PDF):** [`Extenso_procedimiento_matematico_y_estadistico.pdf`](./Extenso_procedimiento_matematico_y_estadistico.pdf)
+🌐 **Aplicación Web Interactiva (GitHub Pages):** [Abrir Calendario de Quemas](https://joelmoralesgutierrez8-lab.github.io/calendario-quemas-mexico/)  
+📄 **Documento Matemático y Estadístico Extenso (PDF):** [`Extenso_procedimiento_matematico_y_estadistico.pdf`](./Extenso_procedimiento_matematico_y_estadistico.pdf)  
+👥 **Repositorio del equipo:** [Stroper-Flame/NSAC-2026](https://github.com/Stroper-Flame/NSAC-2026_Harmonization-of-MODIS-and-VIIRS-Hot-Spots_Burros-Bionicos)
 
 ---
 
