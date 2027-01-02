@@ -1,5 +1,14 @@
-*.zip
+/data/
+/out/
 *.parquet
+*.zip
+*.pkl
+.venv/
 __pycache__/
-
-
+.pytest_cache/
+.ruff_cache/
+*.aux
+*.log
+*.out
+*.toc
+.DS_Store
